@@ -2,6 +2,8 @@
 
 **Directed by Chris Ozols. GPT-6.3 Astra produced the mathematics and the original Lean development. See [PROVENANCE.md](PROVENANCE.md).**
 
+**Palomar:** [Lean-verified partial progress on Erdős #963 (PALOMAR-2026-12-15-000061, v1)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000061&version=1).
+
 > **Proved.** Let $L=\log_2 n$ and $J=\log_2 L$. Then $f(n)-L\to+\infty$. For every $\varepsilon>0$, eventually $L+(1/3-\varepsilon)J\le f(n)\le L+(1/2+\varepsilon)J$. Also $f(n)\ge\lfloor\log_2 n\rfloor$ for every $n\ge 2^{2^{163}+3}$. The all-size bound $f(n)\ge\lfloor\log_2 n\rfloor-3$ holds for every positive $n$.
 >
 > **Open.** Does $f(n)\ge\lfloor\log_2 n\rfloor$ hold for every positive integer $n$?
